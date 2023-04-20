@@ -1,6 +1,6 @@
 # Introduction
 Welcome to Hardware Allocation System, a system for managing different types of hardware and projects. Through this management system, you could create different projects, join and leave projects, and check out or check in a certain amount of hardware from the system for your projects. This user document will help you get started with using our Hardware Allocation System.
-# Instal
+# Install
 To use Hardware Allocation System, you will need to install and run the client and server of this system first. 
 * To run the server, use “cd server” and get into the server directory, and then run “npm start”.
 * To run the client, use “cd client” and “npm install” to install it first, and then run “npm start”.
